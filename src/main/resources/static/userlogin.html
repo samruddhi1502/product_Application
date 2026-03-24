@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<script src="/js/user.js"></script>
+<script
+	src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+</head>
+<body>
+	<h1>User Login</h1>
+
+	<label>Email</label>
+	<input type="text" name="email" id="uemail">
+	<span id="emailerror" style="color: red; display: none">Email format is incorrect</span>
+	<br>
+	<br>
+
+
+	<label>Password</label>
+	<input type="password" name="password" id="upass">
+	<span id="Passworderror" style="color: red; display: none">Password format is incorrect</span>
+	<br>
+	<br>
+
+	<button onclick="userlogin();">Login</button>
+
+</body>
+</html>
